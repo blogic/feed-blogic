@@ -30,7 +30,7 @@ define Package/uconfig
   CATEGORY:=Utilities
   SUBMENU:=uConfig
   TITLE:=UCI renderer
-  DEPENDS=+ucode-mod-nl80211 +ucode-mod-rtnl +ucode-mod-ubus \
+  DEPENDS=+ucode-mod-nl80211 +ucode-mod-rtnl +ucode-mod-ubus +ucode-mod-math \
   	  +ip-full +ip-bridge +ratelimit +pkgen +nlbwmon +wifi-dynamic +cli
 endef
 
